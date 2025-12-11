@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отчет по практике</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1 class="animate-title">Отчет по практике</h1>
+                <p class="subtitle">Выполненные задания и проекты</p>
+
+            </div>
+        </div>
+        <div class="wave"></div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul>
+                <li><a href="#tasks" class="nav-link active"><i class="fas fa-tasks"></i> Задания</a></li>
+                <li><a href="#ais" class="nav-link"><i class="fas fa-desktop"></i> АИС Видеотека</a></li>
+                <li><a href="#mobile" class="nav-link"><i class="fas fa-mobile-alt"></i> Мобильное приложение</a></li>
+                <li><a href="#summary" class="nav-link"><i class="fas fa-chart-line"></i> Итоги</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Tasks Section -->
+        <section id="tasks" class="section">
+            <h2><i class="fas fa-code"></i> Решение задач</h2>
+            <p class="section-description">В ходе практики были решены следующие задачи на Java:</p>
+            
+            <!-- Task 1.1 -->
+            <div class="task-card" data-task="1">
+                <div class="task-header">
+                    <h3>Задание 1.1: Задача линейного алгоритма</h3>
+                    <span class="task-status completed"><i class="fas fa-check-circle"></i> Выполнено</span>
+                </div>
+                <div class="task-content">
+                    <p><strong>Описание:</strong> Решение задачи о возрасте матери и дочери с использованием линейного алгоритма.</p>
+                    <div class="task-details">
+                        <div class="tech-used">
+                            <h4><i class="fas fa-cogs"></i> Использованные технологии:</h4>
+                            <ul>
+                                <li>Java SE</li>
+                                <li>Линейный алгоритм</li>
+                                <li>Арифметические операции</li>
+                            </ul>
+                        </div>
+                        <div class="params">
+                            <h4><i class="fas fa-sliders-h"></i> Параметры:</h4>
+                            <div class="param-tags">
+                                <span class="param-tag">daughterAge (int)</span>
+                                <span class="param-tag">motherAge (int)</span>
+                                <span class="param-tag">daughterAgeFuture (int)</span>
+                                <span class="param-tag">motherAgeFuture (int)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="result">
+                        <h4><i class="fas fa-clipboard-check"></i> Результат:</h4>
+                        <p>Программа вычисляет текущий возраст матери и дочери, а также проверяет результат через 5 лет.</p>
+                        <button class="show-code-btn">Показать логику решения</button>
+                        <div class="code-preview">
+                            <pre><code>// Линейное уравнение: (x + 24 + 5) = 3 * (x + 5)
+// Решение: x = 7 (возраст дочери), x + 24 = 31 (возраст матери)
+int daughterAge = 7;
+int motherAge = daughterAge + 24;</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Task 1.2 -->
+            <div class="task-card" data-task="2">
+                <div class="task-header">
+                    <h3>Задание 1.2: Задача разветвляющегося алгоритма</h3>
+                    <span class="task-status completed"><i class="fas fa-check-circle"></i> Выполнено</span>
+                </div>
+                <div class="task-content">
+                    <p><strong>Описание:</strong> Квест-игра с выбором пути и разными исходами в зависимости от решения пользователя.</p>
+                    <div class="task-details">
+                        <div class="tech-used">
+                            <h4><i class="fas fa-cogs"></i> Использованные технологии:</h4>
+                            <ul>
+                                <li>Java SE</li>
+                                <li>Условные операторы (switch-case)</li>
+                                <li>Класс Scanner для ввода данных</li>
+                                <li>Обработка пользовательского ввода</li>
+                            </ul>
+                        </div>
+                        <div class="params">
+                            <h4><i class="fas fa-sliders-h"></i> Параметры:</h4>
+                            <div class="param-tags">
+                                <span class="param-tag">userChoice (String)</span>
+                                <span class="param-tag">scanner (Scanner)</span>
+                                <span class="param-tag">gameActive (boolean)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="result">
+                        <h4><i class="fas fa-clipboard-check"></i> Результат:</h4>
+                        <p>Программа предоставляет интерактивный квест с 4 возможными вариантами развития событий в зависимости от выбора пользователя.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Task 1.3 -->
+            <div class="task-card" data-task="3">
+                <div class="task-header">
+                    <h3>Задание 1.3: Задача циклического алгоритма</h3>
+                    <span class="task-status completed"><i class="fas fa-check-circle"></i> Выполнено</span>
+                </div>
+                <div class="task-content">
+                    <p><strong>Описание:</strong> Поиск максимального и минимального элементов в массиве чисел с использованием циклического алгоритма.</p>
+                    <div class="task-details">
+                        <div class="tech-used">
+                            <h4><i class="fas fa-cogs"></i> Использованные технологии:</h4>
+                            <ul>
+                                <li>Java SE</li>
+                                <li>Циклические алгоритмы (for)</li>
+                                <li>Работа с массивами</li>
+                                <li>Stream API для проверки</li>
+                            </ul>
+                        </div>
+                        <div class="params">
+                            <h4><i class="fas fa-sliders-h"></i> Параметры:</h4>
+                            <div class="param-tags">
+                                <span class="param-tag">numbers (int[])</span>
+                                <span class="param-tag">min (int)</span>
+                                <span class="param-tag">max (int)</span>
+                                <span class="param-tag">i (int)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="result">
+                        <h4><i class="fas fa-clipboard-check"></i> Результат:</h4>
+                        <p>Программа находит минимальное и максимальное значения в массиве, вычисляет разницу между ними и предоставляет проверку через Stream API.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Task 1.4 -->
+            <div class="task-card" data-task="4">
+                <div class="task-header">
+                    <h3>Задание 1.4: Задача на проектирование классов</h3>
+                    <span class="task-status completed"><i class="fas fa-check-circle"></i> Выполнено</span>
+                </div>
+                <div class="task-content">
+                    <p><strong>Описание:</strong> Разработка системы онлайн-магазина с использованием ООП подходов.</p>
+                    <div class="task-details">
+                        <div class="tech-used">
+                            <h4><i class="fas fa-cogs"></i> Использованные технологии:</h4>
+                            <ul>
+                                <li>Java SE</li>
+                                <li>Объектно-ориентированное программирование</li>
+                                <li>Классы: Product, Customer, Order</li>
+                                <li>Enum OrderStatus</li>
+                                <li>Коллекции (List, Map)</li>
+                            </ul>
+                        </div>
+                        <div class="params">
+                            <h4><i class="fas fa-sliders-h"></i> Ключевые классы:</h4>
+                            <div class="param-tags">
+                                <span class="param-tag">Product (class)</span>
+                                <span class="param-tag">Customer (class)</span>
+                                <span class="param-tag">Order (class)</span>
+                                <span class="param-tag">OrderStatus (enum)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="result">
+                        <h4><i class="fas fa-clipboard-check"></i> Результат:</h4>
+                        <p>Реализована полноценная система онлайн-магазина с возможностью управления товарами, клиентами и заказами, включая изменение статусов заказов и отслеживание остатков товаров.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Task 1.5 -->
+            <div class="task-card" data-task="5">
+                <div class="task-header">
+                    <h3>Задание 1.5: Задача с графическим интерфейсом</h3>
+                    <span class="task-status completed"><i class="fas fa-check-circle"></i> Выполнено</span>
+                </div>
+                <div class="task-content">
+                    <p><strong>Описание:</strong> Создание симулятора города с графическим интерфейсом на Java Swing.</p>
+                    <div class="task-details">
+                        <div class="tech-used">
+                            <h4><i class="fas fa-cogs"></i> Использованные технологии:</h4>
+                            <ul>
+                                <li>Java Swing</li>
+                                <li>Графический интерфейс (GUI)</li>
+                                <li>Анимация с использованием Timer</li>
+                                <li>Классы: CitySimulator, CityPanel, Building, Vehicle</li>
+                            </ul>
+                        </div>
+                        <div class="params">
+                            <h4><i class="fas fa-sliders-h"></i> Основные компоненты:</h4>
+                            <div class="param-tags">
+                                <span class="param-tag">CitySimulator (class)</span>
+                                <span class="param-tag">CityPanel (class)</span>
+                                <span class="param-tag">Building (class)</span>
+                                <span class="param-tag">Vehicle (class)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="result">
+                        <h4><i class="fas fa-clipboard-check"></i> Результат:</h4>
+                        <p>Создан интерактивный симулятор города с изменяемым временем суток, погодой, движущимся транспортом и возможностью добавления новых объектов. Включает панель управления для настройки параметров.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Task 1.6 -->
+            <div class="task-card" data-task="6">
+                <div class="task-header">
+                    <h3>Задание 1.6: Ассемблер</h3>
+                    <span class="task-status completed"><i class="fas fa-check-circle"></i> Выполнено</span>
+                </div>
+                <div class="task-content">
+                    <p><strong>Описание:</strong> Решение задач на языке ассемблера (NASM) для x86-64 архитектуры.</p>
+                    <div class="task-details">
+                        <div class="tech-used">
+                            <h4><i class="fas fa-cogs"></i> Использованные технологии:</h4>
+                            <ul>
+                                <li>Ассемблер NASM</li>
+                                <li>x86-64 архитектура</li>
+                                <li>Системные вызовы Linux</li>
+                                <li>Работа с памятью и регистрами</li>
+                            </ul>
+                        </div>
+                        <div class="params">
+                            <h4><i class="fas fa-sliders-h"></i> Решенные задачи:</h4>
+                            <div class="task-list">
+                                <div class="subtask">
+                                    <h5>Вариант 1: N := N * 2 без арифметических команд</h5>
+                                    <p>Использование команды сдвига <code>shl</code> для умножения на 2.</p>
+                                </div>
+                                <div class="subtask">
+                                    <h5>Вариант 2: N := N div 2</h5>
+                                    <p>Использование команды сдвига <code>shr</code> для целочисленного деления на 2.</p>
+                                </div>
+                                <div class="subtask">
+                                    <h5>Процедура Padd(x, a) — x := x + a</h5>
+                                    <p>Реализация процедуры сложения с передачей параметров через стек.</p>
+                                </div>
+                                <div class="subtask">
+                                    <h5>Процедура Psub(x, a) — x := x – a</h5>
+                                    <p>Реализация процедуры вычитания с передачей параметров через стек.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="result">
+                        <h4><i class="fas fa-clipboard-check"></i> Результат:</h4>
+                        <p>Все задачи успешно решены с использованием низкоуровневых команд ассемблера, продемонстрировано понимание работы с регистрами, памятью и системными вызовами.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AIS Videoteka Section -->
+        <section id="ais" class="section">
+            <h2><i class="fas fa-film"></i> АИС "Видеотека"</h2>
+            <p class="section-description">Автоматизированная информационная система для управления видеопрокатом.</p>
+            
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Описание системы</h3>
+                    <p>АИС "Видеотека" предназначена для автоматизации процессов видеопроката, включая управление фильмами, клиентами, арендами и отчетностью.</p>
+                    
+                    <div class="features">
+                        <h4><i class="fas fa-star"></i> Основные возможности:</h4>
+                        <ul>
+                            <li>Управление каталогом фильмов</li>
+                            <li>Ведение базы клиентов</li>
+                            <li>Оформление и отслеживание аренд</li>
+                            <li>Формирование отчетов</li>
+                            <li>Администрирование системы</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="screenshots">
+                    <h3><i class="fas fa-camera"></i> Скриншоты системы (кликните для увеличения)</h3>
+                    <div class="screenshot-grid">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mobile App Section -->
+        <section id="mobile" class="section">
+            <h2><i class="fas fa-mobile-alt"></i> Мобильное приложение "Видеотека"</h2>
+            <p class="section-description">Мобильная версия системы для клиентов видеопроката.</p>
+            
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Описание приложения</h3>
+                    <p>Мобильное приложение позволяет клиентам просматривать каталог фильмов, покупать или арендовать фильмы, а также управлять своей видеотекой.</p>
+                    
+                    <div class="features">
+                        <h4><i class="fas fa-star"></i> Основные возможности:</h4>
+                        <ul>
+                            <li>Просмотр каталога фильмов</li>
+                            <li>Покупка и аренда фильмов</li>
+                            <li>Управление личной видеотекой</li>
+                            <li>История покупок и просмотров</li>
+                            <li>Рекомендации на основе предпочтений</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="screenshots">
+                    <h3><i class="fas fa-camera"></i> Скриншоты приложения (кликните для увеличения)</h3>
+                    <div class="screenshot-grid">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Summary Section -->
+        <section id="summary" class="section">
+            <h2><i class="fas fa-chart-line"></i> Итоги практики</h2>
+            
+            <div class="summary-card">
+                <div class="summary-stats">
+                    <div class="stat">
+                        <div class="stat-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>6</h3>
+                            <p>Выполненных заданий</p>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>5+</h3>
+                            <p>Технологий освоено</p>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>2</h3>
+                            <p>Реализованных проекта</p>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-icon">
+                            <i class="fas fa-file-code"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>1000+</h3>
+                            <p>Строк кода написано</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="conclusion">
+                    <h3><i class="fas fa-graduation-cap"></i> Выводы</h3>
+                    <p>В ходе практики были успешно выполнены все поставленные задачи, включая:</p>
+                    <ul>
+                        <li>Решение алгоритмических задач на Java различной сложности</li>
+                        <li>Освоение низкоуровневого программирования на ассемблере</li>
+                        <li>Разработку автоматизированной информационной системы "Видеотека"</li>
+                        <li>Создание мобильного приложения для клиентов видеопроката</li>
+                        <li>Применение принципов ООП, проектирования классов и архитектуры приложений</li>
+                    </ul>
+                    <p>Полученные знания и навыки будут полезны в дальнейшей учебной и профессиональной деятельности в области разработки программного обеспечения.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox для просмотра скриншотов -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-caption">
+                <p id="lightbox-title"></p>
+                <p id="lightbox-filename"></p>
+            </div>
+        </div>
+        <a class="prev">&#10094;</a>
+        <a class="next">&#10095;</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3><i class="fas fa-file-alt"></i> Отчет по практике</h3>
+                    <p>2025 год</p>
+                </div>
+
+                <div class="footer-tech">
+                    <h4>Использованные технологии:</h4>
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">Assembler</span>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 Отчет по практике. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
